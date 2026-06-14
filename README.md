@@ -207,5 +207,6 @@ It is designed to be **reviewed, discussed, and extended**, not just run.
 ---
 
 **Built to show how machine learning should be applied — carefully, responsibly, and usefully.**
-
+<br>
+Author-Tanishq Deshpande
 
