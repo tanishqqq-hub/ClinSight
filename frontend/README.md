@@ -40,11 +40,10 @@ The app will open at `http://localhost:5173`
 
 ### 3. Ensure Backend is Running
 
-Make sure your FastAPI backend is running:
+Run the backend from the repository root:
 
 ```bash
-# In your backend directory
-uvicorn main:app --reload
+uvicorn api.main:app --reload
 ```
 
 ## 📁 Project Structure

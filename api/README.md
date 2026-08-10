@@ -172,7 +172,7 @@ pip install -r requirements.txt
 ### Start the server
 
 ```bash
-uvicorn backend.main:app --reload
+uvicorn api.main:app --reload
 ```
 
 ### API Documentation
